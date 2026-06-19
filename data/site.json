@@ -11,11 +11,71 @@
       "title": "MTG Standard Rotation Schedule (2026 & 2027) — Every Set & Date",
       "h1": "MTG Standard Rotation Schedule (2026 & 2027)",
       "intro": "Every set currently legal in Standard, in release order, with the exact year each one rotates out. Updated for the new calendar-year rotation model.",
-      "body": "<p><strong>Short version:</strong> there is <strong>no Standard rotation in 2026</strong>. The next rotation lands with the <strong>first set of 2027</strong> (around February 2027), when six sets leave at once.</p><h2>Sets legal in Standard (as of mid-2026)</h2><table><thead><tr><th>Set</th><th>Released</th><th>Rotates</th></tr></thead><tbody><tr><td>Wilds of Eldraine</td><td>Sep 2023</td><td>2027</td></tr><tr><td>The Lost Caverns of Ixalan</td><td>Nov 2023</td><td>2027</td></tr><tr><td>Murders at Karlov Manor</td><td>Feb 2024</td><td>2027</td></tr><tr><td>Outlaws of Thunder Junction</td><td>Apr 2024</td><td>2027</td></tr><tr><td>Bloomburrow</td><td>Aug 2024</td><td>2027</td></tr><tr><td>Duskmourn: House of Horror</td><td>Sep 2024</td><td>2027</td></tr><tr><td>Foundations</td><td>Nov 2024</td><td>2029 (special)</td></tr><tr><td>Aetherdrift</td><td>Feb 2025</td><td>2028</td></tr><tr><td>Tarkir: Dragonstorm</td><td>Apr 2025</td><td>2028</td></tr><tr><td>Final Fantasy</td><td>Jun 2025</td><td>2028</td></tr><tr><td>Edge of Eternities</td><td>Aug 2025</td><td>2028</td></tr><tr><td>Spider-Man</td><td>Sep 2025</td><td>2028</td></tr><tr><td>Avatar: The Last Airbender</td><td>Nov 2025</td><td>2028</td></tr><tr><td>Lorwyn Eclipsed</td><td>Jan 2026</td><td>2029</td></tr><tr><td>Teenage Mutant Ninja Turtles</td><td>Mar 2026</td><td>2029</td></tr><tr><td>Secrets of Strixhaven</td><td>Apr 2026</td><td>2029</td></tr></tbody></table><h2>How rotation works now</h2><p>A set stays Standard-legal for about three years. Wizards moved rotation to trigger at the <em>start</em> of the calendar year instead of in the fall: starting in 2027, the first set of each year pushes out the oldest sets. <strong>Magic Foundations is the exception</strong> — it was built to stick around longer and won't rotate until at least 2029.</p>",
+      "body": "<p><strong>Short version:</strong> there is <strong>no Standard rotation in 2026</strong>. The next rotation lands with the <strong>first set of 2027</strong> (around February 2027), when six sets leave at once.</p><h2>Sets legal in Standard (as of mid-2026)</h2><table><thead><tr><th>Set</th><th>Released</th><th>Rotates</th></tr></thead><tbody><tr><td>Wilds of Eldraine</td><td>Sep 2023</td><td>2027</td></tr><tr><td>The Lost Caverns of Ixalan</td><td>Nov 2023</td><td>2027</td></tr><tr><td>Murders at Karlov Manor</td><td>Feb 2024</td><td>2027</td></tr><tr><td>Outlaws of Thunder Junction</td><td>Apr 2024</td><td>2027</td></tr><tr><td>Bloomburrow</td><td>Aug 2024</td><td>2027</td></tr><tr><td>Duskmourn: House of Horror</td><td>Sep 2024</td><td>2027</td></tr><tr><td>Foundations</td><td>Nov 2024</td><td>2029 (special)</td></tr><tr><td>Aetherdrift</td><td>Feb 2025</td><td>2028</td></tr><tr><td>Tarkir: Dragonstorm</td><td>Apr 2025</td><td>2028</td></tr><tr><td>Final Fantasy</td><td>Jun 2025</td><td>2028</td></tr><tr><td>Edge of Eternities</td><td>Aug 2025</td><td>2028</td></tr><tr><td>Spider-Man</td><td>Sep 2025</td><td>2028</td></tr><tr><td>Avatar: The Last Airbender</td><td>Nov 2025</td><td>2028</td></tr><tr><td>Lorwyn Eclipsed</td><td>Jan 2026</td><td>2029</td></tr><tr><td>Teenage Mutant Ninja Turtles</td><td>Mar 2026</td><td>2029</td></tr><tr><td>Secrets of Strixhaven</td><td>Apr 2026</td><td>2029</td></tr></tbody></table><h2>How rotation works now</h2><p>A set stays Standard-legal for about three years. Wizards moved rotation to trigger at the <em>start</em> of the calendar year instead of in the fall: starting in 2027, the first set of each year pushes out the oldest sets. <strong>Magic Foundations is the exception</strong> — it was built to stick around longer and won't rotate until at least 2029.</p><h2>Common rotation questions</h2><ul><li><a href=\"./when-is-the-next-mtg-standard-rotation.html\">When is the next Standard rotation?</a></li><li><a href=\"./is-standard-rotating-in-2026.html\">Is Standard rotating in 2026?</a></li><li><a href=\"./mtg-sets-rotating-out-2027.html\">Which sets rotate out in 2027?</a></li><li><a href=\"./what-sets-are-standard-legal-2026.html\">What sets are legal right now?</a></li></ul>",
       "faq": [
-        { "q": "Is there a Standard rotation in 2026?", "a": "No. Standard last rotated in 2025; the next rotation happens with the first set of 2027 (around February 2027). Nothing rotates during 2026." },
-        { "q": "Which sets rotate in 2027?", "a": "Wilds of Eldraine, The Lost Caverns of Ixalan, Murders at Karlov Manor, Outlaws of Thunder Junction, Bloomburrow, and Duskmourn: House of Horror all leave Standard together when the first 2027 set releases." },
-        { "q": "Why does Foundations last longer?", "a": "Foundations was designed as a long-lived core set and is slated to remain Standard-legal until at least 2029, unlike the sets released around it." }
+        {
+          "q": "Is there a Standard rotation in 2026?",
+          "a": "No. Standard last rotated in 2025; the next rotation happens with the first set of 2027 (around February 2027). Nothing rotates during 2026."
+        },
+        {
+          "q": "Which sets rotate in 2027?",
+          "a": "Wilds of Eldraine, The Lost Caverns of Ixalan, Murders at Karlov Manor, Outlaws of Thunder Junction, Bloomburrow, and Duskmourn: House of Horror all leave Standard together when the first 2027 set releases."
+        },
+        {
+          "q": "Why does Foundations last longer?",
+          "a": "Foundations was designed as a long-lived core set and is slated to remain Standard-legal until at least 2029, unlike the sets released around it."
+        }
+      ]
+    },
+    {
+      "slug": "when-is-the-next-mtg-standard-rotation",
+      "title": "When Is the Next MTG Standard Rotation? (Feb 2027)",
+      "h1": "When Is the Next MTG Standard Rotation?",
+      "intro": "The next Standard rotation happens with the first set of 2027 — around February 2027. There is no rotation in 2026.",
+      "body": "<p>Under the current <strong>calendar-year rotation model</strong>, Standard rotates once a year when the first set of the new year releases. The <strong>next rotation is the first 2027 set, around February 2027</strong>. Nothing rotates during 2026, so every Standard-legal set today stays legal through the end of the year.</p><p>When the 2027 rotation hits, six sets leave at once. See the full list on <a href=\"./mtg-sets-rotating-out-2027.html\">which sets rotate out in 2027</a>, or the complete <a href=\"./\">rotation schedule</a>.</p>",
+      "faq": [
+        {
+          "q": "When is the next Standard rotation?",
+          "a": "With the first set of 2027, expected around February 2027. There is no Standard rotation in 2026."
+        },
+        {
+          "q": "Does Standard rotate in 2026?",
+          "a": "No. The current model rotates once per year with the first set of the new year, so the next rotation is in early 2027."
+        }
+      ]
+    },
+    {
+      "slug": "mtg-sets-rotating-out-2027",
+      "title": "Which MTG Sets Rotate Out of Standard in 2027?",
+      "h1": "Which Sets Rotate Out of Standard in 2027?",
+      "intro": "Six sets leave Standard in the first 2027 rotation (around February 2027): Wilds of Eldraine, The Lost Caverns of Ixalan, Murders at Karlov Manor, Outlaws of Thunder Junction, Bloomburrow, and Duskmourn.",
+      "body": "<p>The first 2027 rotation removes <strong>six sets at once</strong>:</p><ul><li><a href=\"./when-does-wilds-of-eldraine-rotate.html\">Wilds of Eldraine</a></li><li><a href=\"./when-does-the-lost-caverns-of-ixalan-rotate.html\">The Lost Caverns of Ixalan</a></li><li><a href=\"./when-does-murders-at-karlov-manor-rotate.html\">Murders at Karlov Manor</a></li><li><a href=\"./when-does-outlaws-of-thunder-junction-rotate.html\">Outlaws of Thunder Junction</a></li><li><a href=\"./when-does-bloomburrow-rotate.html\">Bloomburrow</a></li><li><a href=\"./when-does-duskmourn-rotate.html\">Duskmourn: House of Horror</a></li></ul><p>All six are legal through the end of 2026 and rotate out together when the first 2027 set releases (around February 2027). See the full <a href=\"./\">rotation schedule</a>.</p>",
+      "faq": [
+        {
+          "q": "How many sets rotate out in 2027?",
+          "a": "Six: Wilds of Eldraine, The Lost Caverns of Ixalan, Murders at Karlov Manor, Outlaws of Thunder Junction, Bloomburrow, and Duskmourn."
+        },
+        {
+          "q": "When exactly do they leave?",
+          "a": "When the first set of 2027 releases, around February 2027. They stay legal for all of 2026."
+        }
+      ]
+    },
+    {
+      "slug": "is-standard-rotating-in-2026",
+      "title": "Is MTG Standard Rotating in 2026?",
+      "h1": "Is Standard Rotating in 2026?",
+      "intro": "No. There is no Standard rotation in 2026 — the next rotation is the first set of 2027 (around February 2027).",
+      "body": "<p><strong>No set rotates out of Standard in 2026.</strong> The current calendar-year model rotates once per year, when the first set of the new year releases. The last rotation already happened, and the <a href=\"./when-is-the-next-mtg-standard-rotation.html\">next one is in early 2027</a>.</p><p>That means every card legal in Standard today is safe for the rest of 2026 — you don't need to rebuild your deck for rotation this year. See <a href=\"./what-sets-are-standard-legal-2026.html\">what's legal right now</a> or the full <a href=\"./\">rotation schedule</a>.</p>",
+      "faq": [
+        {
+          "q": "Will my Standard deck rotate in 2026?",
+          "a": "No. Nothing rotates out of Standard in 2026. The next rotation is around February 2027."
+        },
+        {
+          "q": "When is the next rotation after 2026?",
+          "a": "The first set of 2027, expected around February 2027, when six sets leave at once."
+        }
       ]
     },
     {
@@ -25,7 +85,10 @@
       "intro": "The full, current list of Standard-legal sets for 2026 — nothing rotates this year, so this list is stable until February 2027.",
       "body": "<p>As of mid-2026, sixteen sets are legal in Standard, running from <strong>Wilds of Eldraine</strong> (Sep 2023) through <strong>Secrets of Strixhaven</strong> (Apr 2026). Because there is no 2026 rotation, this list only changes when new 2026 sets are added — nothing drops out until the first set of 2027.</p><p>See the full table with rotation dates on the <a href=\"./\">rotation schedule page</a>.</p>",
       "faq": [
-        { "q": "Does the legal set list change during 2026?", "a": "Only by addition — new 2026 sets join Standard, but no set rotates out until the first set of 2027." }
+        {
+          "q": "Does the legal set list change during 2026?",
+          "a": "Only by addition — new 2026 sets join Standard, but no set rotates out until the first set of 2027."
+        }
       ]
     },
     {
@@ -35,7 +98,10 @@
       "intro": "Bloomburrow rotates out of Standard with the first set of 2027 (around February 2027).",
       "body": "<p><strong>Bloomburrow</strong> (released August 2024) stays Standard-legal through all of 2026 and rotates out when the <strong>first 2027 set releases</strong>, around February 2027. It leaves alongside five other sets in the same rotation.</p><p>Until then it is fully legal in Standard. See every set's date on the <a href=\"./\">rotation schedule</a>.</p>",
       "faq": [
-        { "q": "Is Bloomburrow still Standard legal in 2026?", "a": "Yes. Bloomburrow is legal in Standard for all of 2026 and only rotates out with the first set of 2027." }
+        {
+          "q": "Is Bloomburrow still Standard legal in 2026?",
+          "a": "Yes. Bloomburrow is legal in Standard for all of 2026 and only rotates out with the first set of 2027."
+        }
       ]
     },
     {
@@ -45,7 +111,10 @@
       "intro": "Duskmourn: House of Horror rotates out of Standard with the first set of 2027 (around February 2027).",
       "body": "<p><strong>Duskmourn: House of Horror</strong> (released September 2024) is Standard-legal through 2026 and rotates with the <strong>first 2027 set</strong>, around February 2027, in the same wave as Bloomburrow, Karlov Manor, Thunder Junction, Eldraine, and Ixalan.</p><p>See the full schedule on the <a href=\"./\">rotation page</a>.</p>",
       "faq": [
-        { "q": "Is Duskmourn still Standard legal in 2026?", "a": "Yes — Duskmourn is legal for all of 2026 and rotates out with the first set of 2027." }
+        {
+          "q": "Is Duskmourn still Standard legal in 2026?",
+          "a": "Yes — Duskmourn is legal for all of 2026 and rotates out with the first set of 2027."
+        }
       ]
     },
     {
@@ -55,7 +124,10 @@
       "intro": "Wilds of Eldraine rotates out of Standard with the first set of 2027 (around February 2027).",
       "body": "<p><strong>Wilds of Eldraine</strong> (released September 2023) is one of the two oldest sets still in Standard. It rotates out with the <strong>first 2027 set</strong>, around February 2027. It remains fully legal through the end of 2026.</p><p>Full list of dates on the <a href=\"./\">rotation schedule</a>.</p>",
       "faq": [
-        { "q": "Is Wilds of Eldraine still legal in Standard?", "a": "Yes, through the end of 2026. It rotates out with the first set of 2027." }
+        {
+          "q": "Is Wilds of Eldraine still legal in Standard?",
+          "a": "Yes, through the end of 2026. It rotates out with the first set of 2027."
+        }
       ]
     },
     {
@@ -65,7 +137,10 @@
       "intro": "The Lost Caverns of Ixalan rotates out of Standard with the first set of 2027 (around February 2027).",
       "body": "<p><strong>The Lost Caverns of Ixalan</strong> (released November 2023) rotates out with the <strong>first 2027 set</strong>, around February 2027, alongside Wilds of Eldraine and the 2024 sets (except Foundations). It is legal through the end of 2026.</p><p>See the <a href=\"./\">full rotation schedule</a>.</p>",
       "faq": [
-        { "q": "Is The Lost Caverns of Ixalan still Standard legal?", "a": "Yes, through the end of 2026; it rotates with the first 2027 set." }
+        {
+          "q": "Is The Lost Caverns of Ixalan still Standard legal?",
+          "a": "Yes, through the end of 2026; it rotates with the first 2027 set."
+        }
       ]
     },
     {
@@ -75,7 +150,10 @@
       "intro": "Murders at Karlov Manor rotates out of Standard with the first set of 2027 (around February 2027).",
       "body": "<p><strong>Murders at Karlov Manor</strong> (released February 2024) is Standard-legal through 2026 and rotates with the <strong>first 2027 set</strong>, around February 2027.</p><p>See the <a href=\"./\">full rotation schedule</a>.</p>",
       "faq": [
-        { "q": "Is Murders at Karlov Manor still Standard legal in 2026?", "a": "Yes — legal through 2026, rotates out with the first set of 2027." }
+        {
+          "q": "Is Murders at Karlov Manor still Standard legal in 2026?",
+          "a": "Yes — legal through 2026, rotates out with the first set of 2027."
+        }
       ]
     },
     {
@@ -85,7 +163,10 @@
       "intro": "Outlaws of Thunder Junction rotates out of Standard with the first set of 2027 (around February 2027).",
       "body": "<p><strong>Outlaws of Thunder Junction</strong> (released April 2024) is Standard-legal through 2026 and rotates with the <strong>first 2027 set</strong>, around February 2027.</p><p>See the <a href=\"./\">full rotation schedule</a>.</p>",
       "faq": [
-        { "q": "Is Outlaws of Thunder Junction still Standard legal in 2026?", "a": "Yes — legal through 2026, rotates out with the first set of 2027." }
+        {
+          "q": "Is Outlaws of Thunder Junction still Standard legal in 2026?",
+          "a": "Yes — legal through 2026, rotates out with the first set of 2027."
+        }
       ]
     }
   ]
